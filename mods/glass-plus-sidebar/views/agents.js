@@ -198,7 +198,7 @@ export class Agents {
     cx.timer.every(30000, (cx) => cx.notify());
     // The spaces view reports problems with the settings; this one only needs the name.
     cx.spawn(async (cx) => {
-      const { settings } = await loadSettings("better-sidebar", DEFAULT_SETTINGS);
+      const { settings } = await loadSettings("glass-plus-sidebar", DEFAULT_SETTINGS);
       this.nameBy = settings.agent_name;
       cx.notify();
     });
